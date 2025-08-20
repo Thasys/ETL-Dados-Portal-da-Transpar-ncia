@@ -1,0 +1,19 @@
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Banco de dados local do Django
+db.sqlite3
+*.sqlite3
+
+# Arquivos de IDE e sistema
+.vscode/
+.idea/
+*.DS_Store
+
+# Arquivos de dados brutos (opcional, mas recomendado se for muito grande)
+dados/
